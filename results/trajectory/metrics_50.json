@@ -1,0 +1,70 @@
+{
+  "waypoint_error_m": 0.0,
+  "c2_join_errors": [
+    0.0,
+    1.5029073952766851e-15,
+    1.1284553148969744e-14
+  ],
+  "rest_errors": [
+    0.0,
+    0.0
+  ],
+  "box_violation_m": 0.0,
+  "clearance_lower_bound_m": 0.20010000001627423,
+  "min_clearance_m": 0.20307886889604654,
+  "speed_upper_bound_mps": 1.99999998,
+  "acceleration_upper_bound_mps2": 0.7485515401938034,
+  "peak_speed_mps": 1.999407541749647,
+  "peak_acceleration_mps2": 0.7410323255759703,
+  "interior_waypoint_speeds_mps": [
+    0.7421328080877346,
+    0.06070866365105009,
+    1.9004832619587182
+  ],
+  "max_speed_mps": 2.0,
+  "max_acceleration_mps2": 2.0,
+  "required_clearance_m": 0.2,
+  "time_weight": 1.0,
+  "path_length_m": 23.546460147244726,
+  "trajectory_length_m": 23.557318642637266,
+  "flight_time_s": 22.505059732280777,
+  "durations_s": [
+    6.271638983934711,
+    1.3168290072006978,
+    9.16668674090073,
+    5.749905000244636
+  ],
+  "jerk_integral_m2_s5": 1.7585313872648303,
+  "objective": 24.26359111954561,
+  "initial_optimized_objective": 25.871466897742174,
+  "outer_objectives": [
+    25.871466897742174,
+    25.59745960942401,
+    24.73010106956301,
+    24.73010106956301,
+    24.331374180591176,
+    24.331374180591176,
+    24.331374180591176,
+    24.27977968512166,
+    24.27977968512166,
+    24.26359111954561,
+    24.26359111954561
+  ],
+  "inner_solves": 81,
+  "initial_durations_s": [
+    6.899563689376571,
+    1.1282266164439947,
+    9.835481030062697,
+    4.926376794425901
+  ],
+  "stop_baseline_flight_time_s": 22.789648130309164,
+  "stop_baseline_objective": 109.57700967554725,
+  "comparison_flight_time_s": 22.789648130309164,
+  "stop_jerk_at_common_time": 86.78736154523793,
+  "optimized_jerk_at_common_time": 1.6514402877608974,
+  "cylinders": 50,
+  "waypoints": 5,
+  "map_seed": 42,
+  "path_runtime_ms": 3.262208000000044,
+  "trajectory_runtime_ms": 74.782291
+}
